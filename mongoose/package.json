@@ -1,0 +1,10 @@
+{
+  "name": "tarea-mongoose",
+  "private": true,
+  "scripts": {
+    "getting-started": "node getting-started.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.6.2"
+  }
+}

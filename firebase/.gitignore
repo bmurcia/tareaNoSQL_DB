@@ -1,0 +1,5 @@
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+# Claves descargadas desde Firebase (nombre por defecto suele incluir "Firebase" / "Admin SDK")
+*Firebase*.json
+*Admin*SDK*.json
